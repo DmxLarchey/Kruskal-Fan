@@ -1,5 +1,6 @@
 opam-version: "2.0"
 synopsis: "Extending Coq library for manipulating Almost Full relations with the FAN theorem"
+version: "2.3"
 description: """
    This library formalizes additional tools for AF relations, the FAN theorem for inductive bars
    and a constructive variant of König's lemma.
